@@ -15,7 +15,8 @@ I work across information security, IT operations, and network infrastructure. M
 This portfolio brings together practical labs, technical projects, and selected engineering work. Each project is presented through its objective, environment, technical approach, validation method, evidence, and limitations. The emphasis is on what the work demonstrates, not on listing tools without context.
 
 **Focus areas:** security monitoring, digital investigations, asset security, vulnerability assessment, system hardening, network security, and infrastructure operations  
-**Location:** Togo
+**Location:** Togo 
+Available for **remote** work across borders, and I can **relocate** for the right role. 
 
 <p align="center">
   <a href="#selected-technical-work">Selected work</a>
