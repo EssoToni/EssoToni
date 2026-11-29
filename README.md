@@ -16,6 +16,7 @@ This portfolio brings together practical labs, technical projects, and selected 
 
 **Focus areas:** security monitoring, digital investigations, asset security, vulnerability assessment, system hardening, network security, and infrastructure operations  
 **Location:** Togo 
+
 Available for **remote** work across borders, and I can **relocate** for the right role. 
 
 <p align="center">
